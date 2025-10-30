@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UNEAfrica — Projetos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+  <header class="site-header" role="banner">
+    <!-- MESMO HEADER DO INDEX -->
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="UneÁfrica - Página inicial">Une<span>África</span></a>
+      <nav aria-label="Navegação principal">
+        <ul class="main-nav" role="menubar">
+          <li class="nav-item" role="none"><a href="index.html" role="menuitem">Início</a></li>
+          <li class="nav-item" role="none">
+            <a href="projetos.html" role="menuitem" aria-haspopup="true" aria-expanded="false" id="proj-menu" aria-current="page">Projetos</a>
+            <div class="submenu" role="menu" aria-labelledby="proj-menu">
+              <a href="projetos.html#seg-alim" role="menuitem">Alimentação</a>
+              <a href="projetos.html#agua" role="menuitem">Água</a>
+              <a href="projetos.html#edu" role="menuitem">Educação</a>
+            </div>
+          </li>
+          <li class="nav-item" role="none"><a href="cadastro.html" role="menuitem">Cadastro</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="theme-btn" aria-label="Alternar modo escuro">
+        <span class="icon-sun">Sun</span>
+        <span class="icon-moon">Moon</span>
+      </button>
+      <button class="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="line"></span><span class="line"></span><span class="line"></span>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobile-menu" role="region" aria-label="Menu mobile">
+      <div class="panel">
+        <ul class="main-nav" role="menubar">
+          <li class="nav-item" role="none"><a href="index.html" role="menuitem">Início</a></li>
+          <li class="nav-item" role="none">
+            <a href="#" role="menuitem" aria-haspopup="true" aria-expanded="false">Projetos</a>
+            <div class="submenu" role="menu">
+              <a href="projetos.html#seg-alim" role="menuitem">Alimentação</a>
+              <a href="projetos.html#agua" role="menuitem">Água</a>
+              <a href="projetos.html#edu" role="menuitem">Educação</a>
+            </div>
+          </li>
+          <li class="nav-item" role="none"><a href="cadastro.html" role="menuitem">Cadastro</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container" tabindex="-1">
+    <h1>Projetos</h1>
+    <section class="cards">
+      <figure class="card" id="seg-alim">
+        <img src="images/project_food_closeup_1000x700.jpg" alt="Cestas básicas sendo entregues" loading="lazy">
+        <figcaption>
+          <h3>Segurança Alimentar</h3>
+          <p>Distribuição de cestas básicas.</p>
+        </figcaption>
+      </figure>
+      <figure class="card" id="agua">
+        <img src="images/project_water_well_closeup_1000x700.jpg" alt="Poço de água em construção" loading="lazy">
+        <figcaption>
+          <h3>Água Potável</h3>
+          <p>Construção de poços e filtros.</p>
+        </figcaption>
+      </figure>
+      <figure class="card" id="edu">
+        <img src="images/project_school_supplies_1000x700.jpg" alt="Materiais escolares sendo doados" loading="lazy">
+        <figcaption>
+          <h3>Educação</h3>
+          <p>Doação de materiais escolares.</p>
+        </figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer role="contentinfo" class="container">
+    <p>UNEAfrica © 2025 Felix</p>
+  </footer>
+
+  <script src="scripts.js" defer></script>
+</body>
+</html>
